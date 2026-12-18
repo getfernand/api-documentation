@@ -175,6 +175,7 @@
                             "GET /organization/invoices",
                             "PATCH /organization",
                             "POST /organization/hours",
+                            "GET /organization/ai-credits",
                             {
                                 "group": "Channels",
                                 "pages": [
@@ -210,7 +211,10 @@
                             "GET /reporting/knowledge/statistics",
                             "GET /reporting/knowledge/searches",
                             "GET /reporting/knowledge/articles",
-                            "GET /organization/rag/statistics"
+                            "GET /organization/rag/statistics",
+                            "GET /reporting/ai-agent",
+                            "GET /reporting/ai-agent/procedures",
+                            "GET /reporting/rules/intents"
                         ]
                     },
                     {
@@ -268,7 +272,11 @@
                                     "GET /knowledge/articles/{id}",
                                     "PATCH /knowledge/articles/{id}",
                                     "DELETE /knowledge/articles/{id}",
-                                    "PATCH /knowledge/articles/{id}/collections"
+                                    "PATCH /knowledge/articles/{id}/collections",
+
+                                    "GET /knowledge/articles/{id}/revisions",
+                                    "GET /knowledge/articles/{id}/revisions/{revision_id}",
+                                    "POST /knowledge/articles/{id}/revisions/{revision_id}/restore"
                                 ]
                             },
                             {
@@ -290,6 +298,38 @@
                             "GET /changelogs/{id}",
                             "PATCH /changelogs/{id}",
                             "DELETE /changelogs/{id}"
+                        ]
+                    },
+                    {
+                        "group": "Tasks",
+                        "pages": [
+                            "GET /tasks",
+                            "GET /tasks/{id}",
+                            "POST /tasks",
+                            "POST /tasks/suggest",
+                            "POST /tasks/{id}/accept",
+                            "POST /tasks/{id}/unassign",
+                            "POST /tasks/{id}/complete",
+                            "POST /tasks/{id}/refuse",
+                            "PATCH /tasks/{id}"
+                        ]
+                    },
+                    {
+                        "group": "AI Agent",
+                        "pages": [
+                            "POST /conversations/{id}/ai-agent",
+                            "GET /conversations/{id}/ai-runs",
+                            "POST /conversations/{id}/ai-runs/{run_id}/feedback",
+                            {
+                                "group": "Procedures",
+                                "pages": [
+                                    "GET /organization/procedures",
+                                    "GET /organization/procedures/{id}",
+                                    "POST /organization/procedures",
+                                    "PATCH /organization/procedures/{id}",
+                                    "DELETE /organization/procedures/{id}"
+                                ]
+                            }
                         ]
                     },
                     {
