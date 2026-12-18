@@ -283,6 +283,16 @@
                         ]
                     },
                     {
+                        "group": "Changelog",
+                        "pages": [
+                            "GET /changelogs",
+                            "POST /changelogs",
+                            "GET /changelogs/{id}",
+                            "PATCH /changelogs/{id}",
+                            "DELETE /changelogs/{id}"
+                        ]
+                    },
+                    {
                         "group": "AI Data store",
                         "pages": [
                             "GET /organization/rag",
