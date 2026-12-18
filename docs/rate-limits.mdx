@@ -10,8 +10,8 @@ Understanding these limits will help you build robust integrations.
 
 By default, most endpoints are limited by the following restrictions:
 
- * 20 requests per minutes for accessing read-only endpoints (via the `GET` method)
- * 5 requests per minutes for accessing write endpoints (`PUT`, `POST`, `PATCH` and `DELETE`)
+ * 50 requests per minute for accessing read-only endpoints (via the `GET` method)
+ * 25 requests per minute for accessing write endpoints (`PUT`, `POST`, `PATCH` and `DELETE`)
 
 Some endpoints are different rate limits implemented based on their purpose.
 When this is the case, we indicates how much actions you can perform per minutes on these endpoints.
